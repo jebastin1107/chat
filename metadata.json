@@ -1,0 +1,8 @@
+{
+  "name": "VerdantLab",
+  "description": "Agricultural diagnostic chatbot dedicated to fertilizer recommendations and plant infection detection from uploaded images.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
